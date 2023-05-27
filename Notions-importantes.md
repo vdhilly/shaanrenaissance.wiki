@@ -14,6 +14,6 @@
      * Importer depuis un compendium crée une **copie indépendante**. Après les avoir modifiées, les entrées peuvent devoir être réimportées et remplacées, ou ajoutées manuellement.
 
     * Fiche de Personnage (3)
-      * Les entrées à l'interieur d'une fiche de personnage sont des **copies indépendantes**. Par exemple, si vous glissez un Pouvoir depuis le Dossier vers un Personnage, le Pouvoir pourra ensuite être changé dans la fiche de personnage. L'entrée se trouvant dans le Dossier (Et le Compendium) ne sera pas affecté par ce changement.
+      * Les entrées à l'intérieur d'une fiche de personnage sont des **copies indépendantes**. Par exemple, si vous glissez un Pouvoir depuis le Dossier vers un Personnage, le Pouvoir pourra ensuite être changé dans la fiche de personnage. L'entrée se trouvant dans le Dossier (Et le Compendium) ne sera pas affecté par ce changement.
 
       ![Screenshot_1](https://github.com/YoimPouet/shaanrenaissance/assets/65048905/c63df4e6-9d33-4f36-9ee5-d5e5188ad35a)
