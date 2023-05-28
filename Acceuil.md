@@ -11,7 +11,7 @@ Foundry est développé par Foundry Gaming LCC. L'implémentation de Shaan Renai
 ## De quoi avez-vous besoin pour jouer à Shaan Renaissance sur Foundry ? 
 
 Pour jouer avec vos amis, vous aurez besoin de personnages et d'une histoire. 
-Pour apprendre à créer une partie avec le système Shaan Renaissance sur Foundry, consultez le Wiki - [Créer un monde Shaan Renaissance](test.com)
+Pour apprendre à créer une partie avec le système Shaan Renaissance sur Foundry, consultez le Wiki - [Créer un monde Shaan Renaissance](https://github.com/YoimPouet/shaanrenaissance/wiki/Cr%C3%A9er-un-monde)
 
 Ce système fournis tout les éléments de base permettant de jouer à Shaan Renaissance tels que : 
 -Des fiches de personnages (Joueur et Non-joueur)
