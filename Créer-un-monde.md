@@ -22,6 +22,6 @@ Avant de créer une partie Shaan Renaissance, le système de jeu doit être inst
 
 ![Screenshot_4](https://github.com/YoimPouet/shaanrenaissance/assets/65048905/4c0d5b8f-7cb9-4545-b4b4-11d3b3fa13ea)
 
-1._Game Systems -> Install System_
-2. Entrez "Shaan Renaissance" dans la barre de recherche
+1._Game Systems -> Install System_ \
+2. Entrez "Shaan Renaissance" dans la barre de recherche \
 3. Cliquez sur le bouton "Installer" à côté de l'entrée du système de jeu.
